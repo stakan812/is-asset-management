@@ -1,0 +1,21 @@
+# Python environment
+.venv/
+venv/
+ENV/
+
+# Byte-code and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configurations
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Databases & logs
+*.db
+*.sqlite3
+logs/
+*.log
