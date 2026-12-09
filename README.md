@@ -14,4 +14,4 @@
 1. Склонировать репозиторий: `git clone <URL>`
 2. Создать и активировать окружение: `python -m venv .venv && source .venv/bin/activate`
 3. Установить зависимости: `pip install -r requirements.txt`
-4. Запустить приложение: `python main.py`
+4. Запустить приложение: `python main.py` 
